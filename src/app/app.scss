@@ -1,0 +1,72 @@
+/* ===== Global reset/polish ===== */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+input, select, button { font: inherit; }
+
+/* ===== Theme tokens ===== */
+/* Light (default) */
+:root {
+  --bg: #fafafa;
+  --card: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+
+  --chip-bg: #ffffff;
+  --chip-warn: #FEF3C7;
+  --chip-warn-border: #F59E0B55;
+  --chip-ok: #ECFDF5;
+  --chip-ok-border: #10B98133;
+
+  --badge-muted: #F3F4F6;
+
+  --ok-bar: #93C5FD;
+  --bad-bar: #FCA5A5;
+
+  --alert-err-bg: #FEE2E2;
+  --alert-err-border: #EF444433;
+  --alert-err-text: #7f1d1d;
+
+  --alert-warn-bg: #FEF3C7;
+  --alert-warn-border: #F59E0B66;
+  --alert-warn-text: #7c2d12;
+
+  --header-bg: #ffffff;
+  --footer-bg: #ffffff;
+}
+
+/* Dark (toggle by adding class="dark" to <html>) */
+html.dark {
+  --bg: #0b1220;           /* page background */
+  --card: #0f172a;         /* card surfaces */
+  --text: #e5e7eb;         /* main text */
+  --muted: #9ca3af;        /* muted text */
+  --border: #1f2937;       /* borders */
+
+  --chip-bg: #111827;
+  --chip-warn: #3b2f14;
+  --chip-warn-border: #8b5a12aa;
+  --chip-ok: #0f2a1f;
+  --chip-ok-border: #0e5a33aa;
+
+  --badge-muted: #111827;
+
+  --ok-bar: #60a5fa;       /* keep visible on dark */
+  --bad-bar: #f87171;
+
+  --alert-err-bg: #3b1212;
+  --alert-err-border: #ef4444aa;
+  --alert-err-text: #fecaca;
+
+  --alert-warn-bg: #3b2f14;
+  --alert-warn-border: #f59e0baa;
+  --alert-warn-text: #fde68a;
+
+  --header-bg: #0f172a;
+  --footer-bg: #0f172a;
+}
